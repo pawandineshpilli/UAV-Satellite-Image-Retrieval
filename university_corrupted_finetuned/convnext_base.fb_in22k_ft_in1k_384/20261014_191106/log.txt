@@ -1,0 +1,51 @@
+================================================================================
+ SAMPLE4GEO FINE-TUNING PIPELINE: 4 CORRUPTIONS x 5 SEVERITIES
+================================================================================
+Model:                   convnext_base.fb_in22k_ft_in1k_384
+Pretrained Checkpoint:   university_corrupted_finetuned/convnext_base.fb_in22k_ft_in1k_384/20261007_160427/weights_e5.pth
+Clean Satellite Query:   ./data/University-1652-HF/train/satellite
+Corruptions:             ('brightness', 'gaussian_noise', 'jpeg_compression', 'motion_blur')
+Severities:              (1, 2, 3, 4, 5)
+Sampling Mode:           dynamic
+Start Epoch:             6
+Total Epochs:            10
+Batch Size:              4
+Learning Rate:           0.0001
+Device:                  cuda
+Output Directory:        ./university_corrupted_finetuned\convnext_base.fb_in22k_ft_in1k_384\20261014_191106
+================================================================================
+
+Initializing model...
+Model Data Config: {'input_size': (3, 384, 384), 'interpolation': 'bicubic', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'crop_pct': 1.0, 'crop_mode': 'squash'}
+
+Loading checkpoint for fine-tuning from: university_corrupted_finetuned/convnext_base.fb_in22k_ft_in1k_384/20261007_160427/weights_e5.pth
+Checkpoint loaded successfully!
+GPUs available: 1
+
+Image Size Query: (384, 384)
+Image Size Ground: (384, 384)
+Mean: (0.485, 0.456, 0.406)
+Std:  (0.229, 0.224, 0.225)
+
+Configuring Transforms and DataLoader...
+Train Dataset loaded: 0 instances across 0 matched building IDs.
+
+[INFO] Test dataset paths not found or not configured; periodic validation will be skipped.
+
+Scheduler: cosine - max LR: 0.0001
+Warmup Epochs: 0.5 - Warmup Steps: 0
+Train Epochs:  10 - Train Steps:  0
+
+Resuming at epoch 6: schedule step offset = 0/0
+Starting LR for Epoch 6: 0.00010000
+Scheduled LR per epoch (start -> end):
+  Epoch  6: start LR = 0.00010000 (step 0) -> end LR = 0.00010000 (step 0)
+  Epoch  7: start LR = 0.00010000 (step 0) -> end LR = 0.00010000 (step 0)
+  Epoch  8: start LR = 0.00010000 (step 0) -> end LR = 0.00010000 (step 0)
+  Epoch  9: start LR = 0.00010000 (step 0) -> end LR = 0.00010000 (step 0)
+  Epoch 10: start LR = 0.00010000 (step 0) -> end LR = 0.00010000 (step 0)
+
+Shuffle Dataset:
+Original Length: 0 - Length after Shuffle: 0
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 0

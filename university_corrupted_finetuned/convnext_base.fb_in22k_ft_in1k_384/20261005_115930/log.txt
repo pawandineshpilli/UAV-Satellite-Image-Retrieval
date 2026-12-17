@@ -1,0 +1,88 @@
+================================================================================
+ SAMPLE4GEO FINE-TUNING PIPELINE: 4 CORRUPTIONS x 5 SEVERITIES
+================================================================================
+Model:                   convnext_base.fb_in22k_ft_in1k_384
+Pretrained Checkpoint:   pretrained/university/convnext_base.fb_in22k_ft_in1k_384/weights_e1_0.9515.pth
+Clean Satellite Query:   ./data/University-1652-HF/train/satellite
+Corruptions:             ('brightness', 'gaussian_noise', 'jpeg_compression', 'motion_blur')
+Severities:              (1, 2, 3, 4, 5)
+Sampling Mode:           dynamic
+Epochs:                  5
+Batch Size:              4
+Learning Rate:           0.0001
+Device:                  cuda
+Output Directory:        ./university_corrupted_finetuned\convnext_base.fb_in22k_ft_in1k_384\20261005_115930
+================================================================================
+
+Initializing model...
+Model Data Config: {'input_size': (3, 384, 384), 'interpolation': 'bicubic', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'crop_pct': 1.0, 'crop_mode': 'squash'}
+
+Loading pretrained checkpoint for fine-tuning from: pretrained/university/convnext_base.fb_in22k_ft_in1k_384/weights_e1_0.9515.pth
+Pretrained checkpoint loaded successfully!
+GPUs available: 1
+
+Image Size Query: (384, 384)
+Image Size Ground: (384, 384)
+Mean: (0.485, 0.456, 0.406)
+Std:  (0.229, 0.224, 0.225)
+
+Configuring Transforms and DataLoader...
+Train Dataset loaded: 37854 instances across 701 matched building IDs.
+
+[INFO] Test dataset paths not found or not configured; periodic validation will be skipped.
+
+Scheduler: cosine - max LR: 0.0001
+Warmup Epochs: 0.5 - Warmup Steps: 4732
+Train Epochs:  5 - Train Steps:  47320
+
+Shuffle Dataset:
+Original Length: 37854 - Length after Shuffle: 37852
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 2
+First Element ID: 1079 - Last Element ID: 1210
+
+================================================================================
+ READY TO TRAIN. (Run script directly to start fine-tuning)
+================================================================================
+
+------------------------------[Epoch: 1/5_20261005_115930]------------------------------
+Epoch: 1, Train Loss = 0.3688, Lr = 0.000097
+Saved epoch 1 checkpoint to ./university_corrupted_finetuned\convnext_base.fb_in22k_ft_in1k_384\20261005_115930\weights_e1.pth
+
+Shuffle Dataset:
+Original Length: 37854 - Length after Shuffle: 37852
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 2
+First Element ID: 0908 - Last Element ID: 1351
+
+------------------------------[Epoch: 2/5_20261005_115930]------------------------------
+Epoch: 2, Train Loss = 0.3599, Lr = 0.000075
+Saved epoch 2 checkpoint to ./university_corrupted_finetuned\convnext_base.fb_in22k_ft_in1k_384\20261005_115930\weights_e2.pth
+
+Shuffle Dataset:
+Original Length: 37854 - Length after Shuffle: 37852
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 2
+First Element ID: 1579 - Last Element ID: 1631
+
+------------------------------[Epoch: 3/5_20261005_115930]------------------------------
+Epoch: 3, Train Loss = 0.3546, Lr = 0.000041
+Saved epoch 3 checkpoint to ./university_corrupted_finetuned\convnext_base.fb_in22k_ft_in1k_384\20261005_115930\weights_e3.pth
+
+Shuffle Dataset:
+Original Length: 37854 - Length after Shuffle: 37852
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 2
+First Element ID: 1095 - Last Element ID: 1391
+
+------------------------------[Epoch: 4/5_20261005_115930]------------------------------
+Epoch: 4, Train Loss = 0.3520, Lr = 0.000012
+Saved epoch 4 checkpoint to ./university_corrupted_finetuned\convnext_base.fb_in22k_ft_in1k_384\20261005_115930\weights_e4.pth
+
+Shuffle Dataset:
+Original Length: 37854 - Length after Shuffle: 37852
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 2
+First Element ID: 1016 - Last Element ID: 1261
+
+------------------------------[Epoch: 5/5_20261005_115930]------------------------------
